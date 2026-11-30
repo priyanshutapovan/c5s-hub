@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "1.7",
+  "versionCode": 19,
+  "versionName": "1.9",
   "apkUrl": "https://github.com/priyanshutapovan/c5s-hub/releases/latest/download/C5SHub.apk",
-  "notes": "New app icon + removed the media-player card from the notification shade."
+  "notes": "Fixes Paytm/UPI apps and Play Protect flagging the app: no more Accessibility or overlay in C5S Hub. New: voice booster, ride tracking, companion headset link. Reel swiping, WhatsApp call answering and chat read-out moved to the optional C5S Hub Add-on (see the v1.9 release)."
 }
