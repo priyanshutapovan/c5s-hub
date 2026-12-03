@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "2.3",
+  "versionCode": 24,
+  "versionName": "2.4",
   "apkUrl": "https://github.com/priyanshutapovan/c5s-hub/releases/latest/download/C5SHub.apk",
-  "notes": "New Talk mode: talk rider to rider over a hotspot with almost no lag, with AI noise reduction for the helmet mic. Pair mode now tells you exactly whether your phone can play to two headsets."
+  "notes": "New in Talk: Music + Talk. Music stays in full quality and you tap to talk; share the song playing on your phone with the other rider. Switch between Intercom and Music + Talk with one tap, and both phones follow."
 }
