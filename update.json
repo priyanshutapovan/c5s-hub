@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "2.0",
+  "versionCode": 21,
+  "versionName": "2.1",
   "apkUrl": "https://github.com/priyanshutapovan/c5s-hub/releases/latest/download/C5SHub.apk",
-  "notes": "Cleaner, minimal app; Reel mode only in the Reel tab. Link headset now finds your paired C5S. Updates and the add-on now download inside the app, no browser."
+  "notes": "Home now has riding modes: Normal, Pair (two C5S headsets, one song — on phones that support dual audio), Reel and Talk (soon). Headset name, connected and battery are back in a compact strip."
 }
