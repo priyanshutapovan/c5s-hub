@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "2.4",
+  "versionCode": 25,
+  "versionName": "2.5",
   "apkUrl": "https://github.com/priyanshutapovan/c5s-hub/releases/latest/download/C5SHub.apk",
-  "notes": "New in Talk: Music + Talk. Music stays in full quality and you tap to talk; share the song playing on your phone with the other rider. Switch between Intercom and Music + Talk with one tap, and both phones follow."
+  "notes": "A reliability release with 236 bug fixes. Talk resumes after app calls, the headset connection is tracked reliably, voice prompts work on more phones, rides survive the app being killed, and the service comes back when you open the app (unless you stopped it). Reel mode users: update the add-on too (the Hub shows an Add-on update row)."
 }
