@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "2.2",
+  "versionCode": 23,
+  "versionName": "2.3",
   "apkUrl": "https://github.com/priyanshutapovan/c5s-hub/releases/latest/download/C5SHub.apk",
-  "notes": "Reel mode no longer stops working until you restart the app. Less button lag. Pair mode sees any Bluetooth headset as the second one."
+  "notes": "New Talk mode: talk rider to rider over a hotspot with almost no lag, with AI noise reduction for the helmet mic. Pair mode now tells you exactly whether your phone can play to two headsets."
 }
