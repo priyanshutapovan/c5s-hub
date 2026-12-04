@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "2.6",
+  "versionCode": 27,
+  "versionName": "2.7",
   "apkUrl": "https://github.com/priyanshutapovan/c5s-hub/releases/latest/download/C5SHub.apk",
-  "notes": "The volume booster is on Home now. Force override works with music playing: start music in any app and the Hub takes the headset buttons back within a second, so your presses keep running your macros."
+  "notes": "Force override no longer pauses your music and now keeps the headset buttons. New: Media access in the add-on (update it to 1.2 from Home, then tap Allow) takes the buttons back in about 0.2 s and sends Play / Next / Previous straight to your music app."
 }
