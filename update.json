@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "2.5",
+  "versionCode": 26,
+  "versionName": "2.6",
   "apkUrl": "https://github.com/priyanshutapovan/c5s-hub/releases/latest/download/C5SHub.apk",
-  "notes": "A reliability release with 236 bug fixes. Talk resumes after app calls, the headset connection is tracked reliably, voice prompts work on more phones, rides survive the app being killed, and the service comes back when you open the app (unless you stopped it). Reel mode users: update the add-on too (the Hub shows an Add-on update row)."
+  "notes": "The volume booster is on Home now. Force override works with music playing: start music in any app and the Hub takes the headset buttons back within a second, so your presses keep running your macros."
 }
