@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "2.9",
+  "versionCode": 30,
+  "versionName": "3.0",
   "apkUrl": "https://github.com/priyanshutapovan/c5s-hub/releases/latest/download/C5SHub.apk",
-  "notes": "Force override holds again on OnePlus. Double / long press actions now open apps from your pocket: update the add-on to 1.4 from Home and switch it on. Volume booster rebuilt: 200% is now really +12 dB, and voice prompts no longer switch it off."
+  "notes": "Headset presses no longer get missed: a press that did nothing until you pressed again now works the first time. Update the add-on to 1.5 from Home. Buttons > Test & calibrate now shows every press as it arrives."
 }
