@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "2.8",
+  "versionCode": 29,
+  "versionName": "2.9",
   "apkUrl": "https://github.com/priyanshutapovan/c5s-hub/releases/latest/download/C5SHub.apk",
-  "notes": "Volume booster presets: Off, 125%, 150%, 200% (Off by default). Double press to call now works mid-ride. Play after a pause: update the add-on to 1.3 from Home (Force override, Media access) and allow media access."
+  "notes": "Force override holds again on OnePlus. Double / long press actions now open apps from your pocket: update the add-on to 1.4 from Home and switch it on. Volume booster rebuilt: 200% is now really +12 dB, and voice prompts no longer switch it off."
 }
