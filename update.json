@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "3.2",
+  "versionCode": 33,
+  "versionName": "3.3",
   "apkUrl": "https://github.com/priyanshutapovan/c5s-hub/releases/latest/download/C5SHub.apk",
-  "notes": "Works with the app closed: C5S Hub sleeps until the helmet connects, then takes the buttons by itself (do Home → Link once). No notifications, no location (Ride tab removed). New button actions: music volume up/down and volume boost on/off, louder, quieter."
+  "notes": "Developer credit back on Home. Headset battery to the percent when the headset offers it. Plus 3.2: works with the app closed, no notifications, location removed, volume and boost button actions."
 }
