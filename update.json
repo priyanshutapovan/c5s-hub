@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "3.4",
+  "versionCode": 35,
+  "versionName": "3.5",
   "apkUrl": "https://github.com/priyanshutapovan/c5s-hub/releases/latest/download/C5SHub.apk",
-  "notes": "Presses now say what they did (\"Volume booster turned on\", \"Calling Mom\"). Pick call numbers from contacts and hear the name. Activity log in Settings. Stays awake more reliably while the headset is connected."
+  "notes": "Fixes '+' and centre buttons that didn't respond: presses from buttons that send no release now count. More headset keys recognised. Test mode shows every key and volume change the headset sends."
 }
