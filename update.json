@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "3.3",
+  "versionCode": 34,
+  "versionName": "3.4",
   "apkUrl": "https://github.com/priyanshutapovan/c5s-hub/releases/latest/download/C5SHub.apk",
-  "notes": "Developer credit back on Home. Headset battery to the percent when the headset offers it. Plus 3.2: works with the app closed, no notifications, location removed, volume and boost button actions."
+  "notes": "Presses now say what they did (\"Volume booster turned on\", \"Calling Mom\"). Pick call numbers from contacts and hear the name. Activity log in Settings. Stays awake more reliably while the headset is connected."
 }
