@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "3.5",
+  "versionCode": 36,
+  "versionName": "3.6",
   "apkUrl": "https://github.com/priyanshutapovan/c5s-hub/releases/latest/download/C5SHub.apk",
-  "notes": "Fixes '+' and centre buttons that didn't respond: presses from buttons that send no release now count. More headset keys recognised. Test mode shows every key and volume change the headset sends."
+  "notes": "Centre button fixed two ways: the headset now sends a plain pause key, and its assistant button can be caught (Buttons → Center → Catch it). Double press learns how fast you tap, so single presses respond sooner."
 }
